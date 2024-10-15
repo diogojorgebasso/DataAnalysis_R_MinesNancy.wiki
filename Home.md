@@ -4,7 +4,7 @@ Cette Wiki documente mon parcours d'apprentissage en **Analyse de Données** et 
 
 ## Programme des Séances 1 à 6
 
-1. [**Présentation de l'Analyse de Données et du logiciel R**](/aula 1)  
+1. [**Présentation de l'Analyse de Données et du logiciel R**](https://github.com/diogojorgebasso/DataAnalysis_R_MinesNancy/wiki/Aula-1)  
    Introduction générale à l'analyse de données et apprentissage des bases du langage et environnement **R**.
 
 2. **Régression Linéaire**  
